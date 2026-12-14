@@ -153,6 +153,13 @@ evaluation with the durable decision record, which is written
 independently of telemetry. It MUST NOT carry embedded JSON, prompts,
 tool arguments, policy bodies, evidence hashes, or user data.
 
+The instrumentation that records the decision generates the identifier
+at the time of the evaluation; it is unique per decision evaluation
+within that instrumentation's scope. Each dispatch of a call records
+the identifier of the decision that authorized that dispatch: a retry
+that reuses an earlier decision records the same identifier, and a
+retry that is re-evaluated records the new decision's identifier.
+
 **[9] `gen_ai.tool.description`:**
 
 > [!WARNING]
@@ -337,6 +344,13 @@ if and only if one was supplied.
 evaluation with the durable decision record, which is written
 independently of telemetry. It MUST NOT carry embedded JSON, prompts,
 tool arguments, policy bodies, evidence hashes, or user data.
+
+The instrumentation that records the decision generates the identifier
+at the time of the evaluation; it is unique per decision evaluation
+within that instrumentation's scope. Each dispatch of a call records
+the identifier of the decision that authorized that dispatch: a retry
+that reuses an earlier decision records the same identifier, and a
+retry that is re-evaluated records the new decision's identifier.
 
 **[11] `gen_ai.tool.description`:**
 
@@ -528,6 +542,13 @@ if and only if one was supplied.
 evaluation with the durable decision record, which is written
 independently of telemetry. It MUST NOT carry embedded JSON, prompts,
 tool arguments, policy bodies, evidence hashes, or user data.
+
+The instrumentation that records the decision generates the identifier
+at the time of the evaluation; it is unique per decision evaluation
+within that instrumentation's scope. Each dispatch of a call records
+the identifier of the decision that authorized that dispatch: a retry
+that reuses an earlier decision records the same identifier, and a
+retry that is re-evaluated records the new decision's identifier.
 
 **[9] `gen_ai.skill.description`:**
 
@@ -726,6 +747,13 @@ if and only if one was supplied.
 evaluation with the durable decision record, which is written
 independently of telemetry. It MUST NOT carry embedded JSON, prompts,
 tool arguments, policy bodies, evidence hashes, or user data.
+
+The instrumentation that records the decision generates the identifier
+at the time of the evaluation; it is unique per decision evaluation
+within that instrumentation's scope. Each dispatch of a call records
+the identifier of the decision that authorized that dispatch: a retry
+that reuses an earlier decision records the same identifier, and a
+retry that is re-evaluated records the new decision's identifier.
 
 **[9] `gen_ai.skill.description`:**
 
@@ -950,6 +978,13 @@ if and only if one was supplied.
 evaluation with the durable decision record, which is written
 independently of telemetry. It MUST NOT carry embedded JSON, prompts,
 tool arguments, policy bodies, evidence hashes, or user data.
+
+The instrumentation that records the decision generates the identifier
+at the time of the evaluation; it is unique per decision evaluation
+within that instrumentation's scope. Each dispatch of a call records
+the identifier of the decision that authorized that dispatch: a retry
+that reuses an earlier decision records the same identifier, and a
+retry that is re-evaluated records the new decision's identifier.
 
 **[13] `gen_ai.skill.description`:** If the command is associated with a skill and its description is available.
 

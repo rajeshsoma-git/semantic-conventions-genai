@@ -108,6 +108,13 @@ evaluation with the durable decision record, which is written
 independently of telemetry. It MUST NOT carry embedded JSON, prompts,
 tool arguments, policy bodies, evidence hashes, or user data.
 
+The instrumentation that records the decision generates the identifier
+at the time of the evaluation; it is unique per decision evaluation
+within that instrumentation's scope. Each dispatch of a call records
+the identifier of the decision that authorized that dispatch: a retry
+that reuses an earlier decision records the same identifier, and a
+retry that is re-evaluated records the new decision's identifier.
+
 **[2] `gen_ai.authorization.policy.id`:** The identifier points to a producer-owned policy record. It MUST NOT
 carry the policy body or the limit values the policy applied.
 
